@@ -1,0 +1,11 @@
+{
+  "name": "ラゥメン大地 HP",
+  "description": "秋田市広面のラーメン店「ラゥメン大地」のデモHP。貝出汁ラーメン・朝ラー文化の紹介。",
+  "url": "https://hp-raumen-daichi.vercel.app",
+  "version": "1.0.0",
+  "capabilities": [],
+  "provider": {
+    "organization": "EZOAI",
+    "url": "https://ezoai.jp"
+  }
+}
