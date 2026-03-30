@@ -66,9 +66,9 @@ export default function Concept() {
               className="text-base md:text-lg leading-[1.9] tracking-wide"
               style={{ color: "var(--color-kinari)", opacity: 0.85 }}
             >
-              2025年12月、秋田市広面に移転リニューアル。
+              2025年12月、秋田市広面に移転リニューアルオープン。
               <br />
-              新たな地で、変わらぬ味を。
+              新たな地で、変わらぬ味をお届けしています。
             </p>
           </div>
         </div>
